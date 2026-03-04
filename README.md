@@ -1,0 +1,2 @@
+# TesteMineracao
+Teste de Streamlit
